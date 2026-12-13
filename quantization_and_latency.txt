@@ -1,0 +1,10 @@
+Quantization and Inference Latency
+Quantization reduces the numerical precision of model weights and/or activations—for example from 32-bit floating point (FP32) to 16-bit (FP16) or 8-bit / 4-bit integers (INT8 / INT4).
+
+Why Quantization Matters:
+- Smaller memory footprint: Lower bit-widths shrink model file size and runtime RAM/VRAM usage.
+- Faster execution on supported hardware: Reduced memory bandwidth pressure often improves token generation or inference speed.
+
+Latency and Thresholding Basics:
+- End-to-end latency includes input preprocessing/retrieval, model forward pass, and output generation.
+- Confidence or similarity thresholds help filter out weak or irrelevant matches before presenting answers to users.

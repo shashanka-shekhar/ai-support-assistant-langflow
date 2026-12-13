@@ -1,0 +1,11 @@
+Retrieval-Augmented Generation (RAG) Basics
+RAG grounds a language model's response in external reference documents rather than relying solely on weights memorized during training.
+
+Standard RAG Flow:
+1. Chunking & Indexing: Split reference documents into smaller text chunks, convert chunks into vector embeddings, and store them in a vector store or knowledge base.
+2. Query & Retrieval: Embed the user's question and retrieve the top-k most similar chunks.
+3. Grounded Generation: Pass the retrieved chunks and user question into a prompt so the LLM answers using that context.
+
+Why RAG Helps:
+- Reduces unsupported guesses by tying answers to specific reference material.
+- Makes updating domain facts easier without retraining the underlying LLM.

@@ -1,0 +1,11 @@
+Edge AI vs. Cloud AI
+Edge AI runs machine learning or LLM inference locally on edge devices—such as smartphones, laptops, or local workstations—rather than sending every request to a remote cloud server.
+
+Key Benefits:
+- Privacy and data locality: Sensitive inputs stay on the local device instead of crossing external networks.
+- Offline capability: Applications continue working when internet connectivity is unreliable or unavailable.
+- Predictable network behavior: Eliminates round-trip network latency to external APIs.
+
+Key Trade-offs:
+- Hardware constraints: Limited RAM, VRAM, storage, and thermal budgets restrict model size and context length.
+- Model management: Updating models or knowledge bases on-device requires careful packaging and storage budgeting.
