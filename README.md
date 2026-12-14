@@ -88,7 +88,7 @@ screenshots/
 
 ## Demo Video
 
-[Demo video]((https://drive.google.com/file/d/1nlMfwuBjDsyacw8_JZlKay1QpInOWT7n/view?usp=sharing))
+[Demo video](https://drive.google.com/file/d/1nlMfwuBjDsyacw8_JZlKay1QpInOWT7n/view?usp=sharing)
 
 ## What I Learned
 
